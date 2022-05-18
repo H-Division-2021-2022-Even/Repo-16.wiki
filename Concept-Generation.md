@@ -1,6 +1,6 @@
 <hr />
 
-<h1><span style="color: #008000;"><strong><span style="font-size: 28px; font-family: 'arial black', sans-serif;">Function Chart:</span></strong></span></h1>
+<h1><span style="color: #008000;"><strong><span style="font-size: 28px; font-family: 'arial black', sans-serif;">Function Chart :</span></strong></span></h1>
 <table role="table">
 <thead>
 <tr>
